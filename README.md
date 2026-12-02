@@ -115,25 +115,4 @@ I learn best by building real projects, working with others, reviewing code and 
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sodabarauf&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sodabarauf&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
----
-
-## 📫 Let's Connect
-
-<p align="center">
-  <a href="mailto:sodabarauf4@gmail.com">
-    <img src="https://img.shields.io/badge/sodabarauf4%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" />
-  </a>
-</p>
-
-<p align="center">
-  <i>Building, learning, and improving one project at a time.</i>
-</p>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:6366F1&height=100&section=footer" width="100%" alt="" />
